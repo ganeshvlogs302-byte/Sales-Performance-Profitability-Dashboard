@@ -24,8 +24,6 @@ The dashboard helps understand profitable states, cities, product sub-categories
 - Washington is the most profitable city among the displayed top 10 cities.
 - Regular Air is the most frequently used shipment mode.
 - Tables is the least profitable product sub-category among the displayed bottom 3.
-## Dashboard Preview
-![Sales Performance Dashboard](Images/Sales_Dashboard.webp)
 ## Project Files
 - Dashboard: Excel dashboard workbook.
 - Images: Dashboard screenshot.
